@@ -68,58 +68,6 @@
   color: var(--primary-color);
   font-weight: 500;
 }
-/* =========================================
-   TIKTOK PRESENTATION
-========================================= */
-.tiktok-presentation {
-  width: 100%;
-  max-width: 780px;
-  min-height: 285px;
-  margin: 0 auto;
-  padding: 0.75rem;
-  border-radius: 22px;
-  background: linear-gradient(
-    135deg,
-    rgba(255, 240, 246, 0.72),
-    rgba(236, 228, 255, 0.72)
-  );
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 2px solid rgba(255, 255, 255, 0.85);
-  box-shadow: 0 8px 24px rgba(136, 97, 159, 0.14);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.5rem;
-  overflow: hidden;
-}
-
-@media (max-width: 520px) {
-  .tiktok-presentation {
-    min-height: 262px;
-  }
-}
-
-.tiktok-presentation blockquote:not(:has(iframe))::before {
-  content: 'Cargando perfil...';
-  display: block;
-  padding: 4.5rem 0;
-  text-align: center;
-  font-size: 0.9rem;
-  color: rgba(136, 97, 159, 0.75);
-}
-
-.tiktok-presentation header {
-  width: 100%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-style: italic;
-  font-size: 1.2rem;
-  font-weight: bold;
-  color: var(--primary-color);
-  padding: 0 var(--space-md);
-}
 
 /* =========================================
    1. SELECTOR HORIZONTAL
