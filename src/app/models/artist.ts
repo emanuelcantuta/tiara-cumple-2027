@@ -4,4 +4,5 @@ export enum Artist {
     EVAN = 'EVAN',
     LOONA = 'LOONA',
     AESPA = 'AESPA',
+    AIRBAG = 'AIRBAG',
 }

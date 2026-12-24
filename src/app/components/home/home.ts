@@ -97,6 +97,13 @@ export class Home {
       audioSource: this.buildAudioSource('assets/audio/music/loona/loona-butterfly'),
       color: '#61889f'
     },
+    {
+      coverUrl: 'assets/images/airbag/pensamientos-portada.webp',
+      title: 'Pensamientos',
+      artist: Artist.AIRBAG,
+      audioSource: this.buildAudioSource('assets/audio/music/airbag/airbag-pensamientos'),
+      color: '#485c75'
+    },
 
   ];
 
