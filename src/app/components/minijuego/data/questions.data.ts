@@ -13,8 +13,8 @@ export const QUESTIONS_DATA: Question[] = [
     id: 2,
     category: '📜 Historia',
     text: '¿Dónde o cómo fue la primera vez que interactuamos?',
-    options: ['En la escuela', 'En un cumple familiar', 'En una plaza', 'Por chat'],
-    correctAnswer: 'En un cumple familiar',
+    options: ['En la escuela', 'En un cumple', 'En una plaza', 'Por chat'],
+    correctAnswer: 'En un cumple',
     color: '#A8D8FF'
   },
   {

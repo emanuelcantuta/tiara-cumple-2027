@@ -1,7 +1,7 @@
 export const SECRET_CLUES = [
-  'te',
-  'extraño',
-  'mucho'
+  'Feliz',
+  'Cumple',
+  'Tiara'
 ] as const;
 
 export const FULL_SECRET_PASSWORD = SECRET_CLUES

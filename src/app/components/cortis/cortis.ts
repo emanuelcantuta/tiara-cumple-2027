@@ -56,11 +56,11 @@ export class Cortis {
           url: 'https://www.tiktok.com/@juhoongatitolindo/video/7691147805037006088' 
         },
         {
-          text: `Si estás estudiando, espero que te vaya bien en tus estudios, también tienes que comer bien y estar 
-          saludable. Nunca estés triste, <strong>por favor sé feliz, y te mostraré muchas cosas buenas para que siempre 
-          puedas ser feliz.</strong>`,
-          englishText: '"Please be happy, and I will show you many good things so that you can always be happy."',
-          url: 'https://www.tiktok.com/@vaehcor/video/7612111158069251359' 
+          text: `Si alguien dijera que yo te salvé su vida... no lo hice. !Tú lo hiciste! 
+          Mi música, mi arte, mi presencia es solo música de fondo. <strong>!Así que... lo hiciste!
+          gracias a tu poder!</strong>`,
+          englishText: '"For that, you did it!, so you did it, shoutout to power!​‌"',
+          url: 'https://www.tiktok.com/@joshiteppanyaki/video/7717674243986640180' 
         },
         {
           text: `Siento que solo estoy tratando de ser yo mismo, como era antes. 
